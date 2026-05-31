@@ -1,0 +1,9 @@
+py -3.11 -m pip install -r requirements.txt
+py -3.11 bot.py
+
+
+@echo off
+chcp 65001 >nul
+cd /d "C:\TUSUR_bot"
+py -3.11 bot.py
+pause
